@@ -1,0 +1,150 @@
+{
+ "batch": 10,
+ "rate": 63.52,
+ "X_R": 90.75,
+ "duration": 90,
+ "restart_at_s": 30,
+ "db_restart": 1796356949.291963,
+ "old_pods": [
+  "worker-6bd86c666b-2gkxz",
+  "worker-6bd86c666b-lt54s",
+  "worker-6bd86c666b-r2sbc",
+  "worker-6bd86c666b-x4rcx",
+  "worker-6bd86c666b-z7hvc"
+ ],
+ "new_pods": [
+  "worker-84dbf7db55-4csj2",
+  "worker-84dbf7db55-8w5qm",
+  "worker-84dbf7db55-lcjbw",
+  "worker-84dbf7db55-t2wql",
+  "worker-84dbf7db55-z4x6g"
+ ],
+ "held_before_restart": [
+  {
+   "id": 1769,
+   "worker_id": "worker-6bd86c666b-x4rcx",
+   "token": 1
+  }
+ ],
+ "exit_codes": {
+  "worker-6bd86c666b-2gkxz": {
+   "exitCode": 0,
+   "reason": "Completed",
+   "finishedAt": "2026-12-04T04:02:31Z"
+  },
+  "worker-6bd86c666b-lt54s": {
+   "exitCode": 0,
+   "reason": "Completed",
+   "finishedAt": "2026-12-04T04:02:32Z"
+  },
+  "worker-6bd86c666b-r2sbc": {
+   "exitCode": 0,
+   "reason": "Completed",
+   "finishedAt": "2026-12-04T04:02:31Z"
+  },
+  "worker-6bd86c666b-x4rcx": {
+   "exitCode": 0,
+   "reason": "Completed",
+   "finishedAt": "2026-12-04T04:02:31Z"
+  },
+  "worker-6bd86c666b-z7hvc": {
+   "exitCode": 0,
+   "reason": "Completed",
+   "finishedAt": "2026-12-04T04:02:29Z"
+  }
+ },
+ "exit_lines": {
+  "worker-6bd86c666b-2gkxz": [
+   {
+    "ts": 1796356951.017,
+    "worker": "worker-6bd86c666b-2gkxz",
+    "ev": "sigterm",
+    "held": 1
+   },
+   {
+    "ts": 1796356951.04,
+    "worker": "worker-6bd86c666b-2gkxz",
+    "ev": "exit",
+    "code": 0,
+    "reason": "sigterm"
+   }
+  ],
+  "worker-6bd86c666b-lt54s": [
+   {
+    "ts": 1796356952.023,
+    "worker": "worker-6bd86c666b-lt54s",
+    "ev": "sigterm",
+    "held": 0
+   },
+   {
+    "ts": 1796356952.025,
+    "worker": "worker-6bd86c666b-lt54s",
+    "ev": "exit",
+    "code": 0,
+    "reason": "sigterm"
+   }
+  ],
+  "worker-6bd86c666b-r2sbc": [
+   {
+    "ts": 1796356951.079,
+    "worker": "worker-6bd86c666b-r2sbc",
+    "ev": "sigterm",
+    "held": 1
+   },
+   {
+    "ts": 1796356951.091,
+    "worker": "worker-6bd86c666b-r2sbc",
+    "ev": "exit",
+    "code": 0,
+    "reason": "sigterm"
+   }
+  ],
+  "worker-6bd86c666b-x4rcx": [
+   {
+    "ts": 1796356950.975,
+    "worker": "worker-6bd86c666b-x4rcx",
+    "ev": "sigterm",
+    "held": 1
+   },
+   {
+    "ts": 1796356950.983,
+    "worker": "worker-6bd86c666b-x4rcx",
+    "ev": "exit",
+    "code": 0,
+    "reason": "sigterm"
+   }
+  ],
+  "worker-6bd86c666b-z7hvc": [
+   {
+    "ts": 1796356949.575,
+    "worker": "worker-6bd86c666b-z7hvc",
+    "ev": "sigterm",
+    "held": 1
+   },
+   {
+    "ts": 1796356949.604,
+    "worker": "worker-6bd86c666b-z7hvc",
+    "ev": "exit",
+    "code": 0,
+    "reason": "sigterm"
+   }
+  ]
+ },
+ "returned": [],
+ "returned_count": 0,
+ "returned_by_logs": 0,
+ "counts": {
+  "done": 5717
+ },
+ "failed": 0,
+ "multi_results": 0,
+ "multi_done_logs": 0,
+ "attempts_gt1": 0,
+ "attempts_dist": [
+  {
+   "attempts": 1,
+   "n": 5717
+  }
+ ],
+ "factor": 0.7
+}

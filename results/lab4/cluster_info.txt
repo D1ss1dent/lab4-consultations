@@ -1,0 +1,37 @@
+NAME                STATUS   ROLES                  AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE           KERNEL-VERSION                     CONTAINER-RUNTIME
+k3d-lab4-agent-0    Ready    <none>                 68s   v1.31.5+k3s1   172.18.0.5    <none>        K3s v1.31.5+k3s1   6.6.87.2-microsoft-standard-WSL2   containerd://1.7.23-k3s2
+k3d-lab4-agent-1    Ready    <none>                 68s   v1.31.5+k3s1   172.18.0.4    <none>        K3s v1.31.5+k3s1   6.6.87.2-microsoft-standard-WSL2   containerd://1.7.23-k3s2
+k3d-lab4-server-0   Ready    control-plane,master   70s   v1.31.5+k3s1   172.18.0.3    <none>        K3s v1.31.5+k3s1   6.6.87.2-microsoft-standard-WSL2   containerd://1.7.23-k3s2
+
+NAME                                 READY   STATUS      RESTARTS   AGE   IP          NODE                NOMINATED NODE   READINESS GATES
+db-0                                 1/1     Running     0          41s   10.42.2.4   k3d-lab4-server-0   <none>           <none>
+db-migrate-blbhd                     0/1     Completed   0          24s   10.42.2.5   k3d-lab4-server-0   <none>           <none>
+kube-state-metrics-565c774cd-gbxvd   1/1     Running     0          18s   10.42.2.6   k3d-lab4-server-0   <none>           <none>
+postgres-exporter-79c7455784-hmfrm   1/1     Running     0          17s   10.42.2.7   k3d-lab4-server-0   <none>           <none>
+prometheus-5b8dc857c8-s22rb          1/1     Running     0          17s   10.42.2.9   k3d-lab4-server-0   <none>           <none>
+web-7b467bf665-8d82d                 1/1     Running     0          21s   10.42.0.3   k3d-lab4-agent-0    <none>           <none>
+worker-76645b7646-gvm5z              1/1     Running     0          19s   10.42.1.3   k3d-lab4-agent-1    <none>           <none>
+
+NAME                                 READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/kube-state-metrics   1/1     1            1           18s
+deployment.apps/postgres-exporter    1/1     1            1           17s
+deployment.apps/prometheus           1/1     1            1           17s
+deployment.apps/web                  1/1     1            1           21s
+deployment.apps/worker               1/1     1            1           19s
+
+NAME                  READY   AGE
+statefulset.apps/db   1/1     41s
+
+NAME                         TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+service/db                   ClusterIP   None            <none>        5432/TCP         41s
+service/kube-state-metrics   ClusterIP   10.43.137.59    <none>        8080/TCP         18s
+service/postgres-exporter    ClusterIP   10.43.193.57    <none>        9187/TCP         17s
+service/prometheus           NodePort    10.43.160.145   <none>        9090:30090/TCP   17s
+service/web                  NodePort    10.43.4.220     <none>        8000:30080/TCP   21s
+
+NAME                          DATA   AGE
+configmap/db-migrations       1      41s
+configmap/kube-root-ca.crt    1      41s
+configmap/prometheus-config   1      17s
+configmap/web-config          5      21s
+configmap/worker-config       14     19s

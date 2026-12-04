@@ -1,0 +1,236 @@
+{
+ "name": "naive_poll10",
+ "env": {
+  "CLAIM_MODE": "naive",
+  "RESULT_MODE": "insert",
+  "LEASE_SECONDS": "0",
+  "HEARTBEAT": "0",
+  "POLL_MS": "10",
+  "FAIL_RATE": "0",
+  "BATCH": "1"
+ },
+ "tasks": 300,
+ "counts": {
+  "done": 300
+ },
+ "results_rows": 372,
+ "dup_results": 68,
+ "D_results": 0.22666666666666666,
+ "dup_logs": 68,
+ "D_logs": 0.22666666666666666,
+ "multi_claim_logs": 68,
+ "dup_examples": [
+  {
+   "task_id": 1,
+   "n": 5,
+   "workers": [
+    "worker-7bd8f87f7c-wpfmr",
+    "worker-7bd8f87f7c-f6p5t",
+    "worker-7bd8f87f7c-8wm5r",
+    "worker-7bd8f87f7c-7jxsx",
+    "worker-7bd8f87f7c-zv7vn"
+   ]
+  },
+  {
+   "task_id": 3,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-f6p5t",
+    "worker-7bd8f87f7c-7jxsx"
+   ]
+  },
+  {
+   "task_id": 9,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-7jxsx",
+    "worker-7bd8f87f7c-8wm5r"
+   ]
+  },
+  {
+   "task_id": 10,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-7jxsx",
+    "worker-7bd8f87f7c-f6p5t"
+   ]
+  },
+  {
+   "task_id": 17,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-8wm5r",
+    "worker-7bd8f87f7c-f6p5t"
+   ]
+  },
+  {
+   "task_id": 18,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-7jxsx",
+    "worker-7bd8f87f7c-zv7vn"
+   ]
+  },
+  {
+   "task_id": 19,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-8wm5r",
+    "worker-7bd8f87f7c-f6p5t"
+   ]
+  },
+  {
+   "task_id": 24,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-8wm5r",
+    "worker-7bd8f87f7c-f6p5t"
+   ]
+  },
+  {
+   "task_id": 25,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-zv7vn",
+    "worker-7bd8f87f7c-7jxsx"
+   ]
+  },
+  {
+   "task_id": 26,
+   "n": 2,
+   "workers": [
+    "worker-7bd8f87f7c-8wm5r",
+    "worker-7bd8f87f7c-f6p5t"
+   ]
+  }
+ ],
+ "duration_s": 7.619793176651001,
+ "lock_waits_max": 0,
+ "locks_not_granted_max": 0,
+ "samples": [
+  {
+   "host": 1796354714.1983967,
+   "db": 1796354714.197672,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354715.2039347,
+   "db": 1796354715.203248,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354716.204787,
+   "db": 1796354716.20279,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354717.2139103,
+   "db": 1796354717.211862,
+   "queued": 8,
+   "running": 3,
+   "done": 37,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 22
+  },
+  {
+   "host": 1796354718.2205374,
+   "db": 1796354718.217843,
+   "queued": 15,
+   "running": 5,
+   "done": 128,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354719.2458887,
+   "db": 1796354719.243205,
+   "queued": 22,
+   "running": 4,
+   "done": 224,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354720.235277,
+   "db": 1796354720.233056,
+   "queued": 0,
+   "running": 0,
+   "done": 300,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354721.2478054,
+   "db": 1796354721.246114,
+   "queued": 0,
+   "running": 0,
+   "done": 300,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  }
+ ],
+ "pods": [
+  "worker-7bd8f87f7c-7jxsx",
+  "worker-7bd8f87f7c-8wm5r",
+  "worker-7bd8f87f7c-f6p5t",
+  "worker-7bd8f87f7c-wpfmr",
+  "worker-7bd8f87f7c-zv7vn"
+ ],
+ "prom": {
+  "window_s": 21,
+  "claim_p99_s": 0.0037432970494093217,
+  "claim_p50_s": 0.00029775023690919956,
+  "claims_empty": 7999.481714859616,
+  "claims_task": 102.33619521952195,
+  "tasks_done": 106.38732149214923,
+  "step_mean_s": {
+   "claim": 0.0005170661408303228,
+   "fetch": 0.0017989261324063007,
+   "process": 0.03502366315417814,
+   "store": 0.004423724071289174
+  },
+  "db_tps": 482.1241062053103,
+  "db_cpu_cores": 0.11682496371552974,
+  "worker_cpu_cores": {
+   "worker-7bd8f87f7c-8wm5r": 0.1399835633337976,
+   "worker-7bd8f87f7c-zv7vn": 0.13807368967306696,
+   "worker-7bd8f87f7c-f6p5t": 0.10961140224069388
+  }
+ }
+}

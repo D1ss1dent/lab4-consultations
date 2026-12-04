@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: worker-config
+  namespace: lab4
+data:
+  DB_HOST: db-0.db
+  DB_PORT: "5432"
+  WEB_URL: http://web:8000
+  LEASE_SECONDS: "5"
+  HEARTBEAT: "1"
+  POLL_MS: "10"
+  FAIL_RATE: "0"
+  CLAIM_MODE: skip
+  RESULT_MODE: upsert
+  BATCH: "1"
+  SLICE_SIZE: "256"
+  Q_LO: "0.05"
+  Q_HI: "0.95"
+  STOP_TIMEOUT: "25"

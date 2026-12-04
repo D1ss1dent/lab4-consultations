@@ -1,0 +1,5 @@
+{
+ "docker_ncpu": 12,
+ "docker_mem_gib": 15.48,
+ "docker_server_version": "28.3.0"
+}

@@ -1,0 +1,78 @@
+> kubectl -n lab4 get pods -o wide
+NAME                                 READY   STATUS      RESTARTS   AGE   IP          NODE                NOMINATED NODE   READINESS GATES
+db-0                                 1/1     Running     0          59s   10.42.2.4   k3d-lab4-server-0   <none>           <none>
+db-migrate-blbhd                     0/1     Completed   0          42s   10.42.2.5   k3d-lab4-server-0   <none>           <none>
+kube-state-metrics-565c774cd-gbxvd   1/1     Running     0          36s   10.42.2.6   k3d-lab4-server-0   <none>           <none>
+postgres-exporter-79c7455784-hmfrm   1/1     Running     0          35s   10.42.2.7   k3d-lab4-server-0   <none>           <none>
+prometheus-5b8dc857c8-s22rb          1/1     Running     0          35s   10.42.2.9   k3d-lab4-server-0   <none>           <none>
+web-7b467bf665-8d82d                 1/1     Running     0          39s   10.42.0.3   k3d-lab4-agent-0    <none>           <none>
+worker-5c498dc55-6bhwn               1/1     Running     0          7s    10.42.0.4   k3d-lab4-agent-0    <none>           <none>
+
+> \d tasks
+id|bigint||not null|generated always as identity
+record_id|bigint||not null|
+status|character varying(16)||not null|'queued'::character varying
+seed|bigint||not null|
+attempts|integer||not null|0
+max_attempts|integer||not null|3
+token|bigint||not null|0
+lease_until|timestamp with time zone|||
+worker_id|text|||
+created_at|timestamp with time zone||not null|now()
+started_at|timestamp with time zone|||
+finished_at|timestamp with time zone|||
+
+> \d task_results
+task_id|bigint||not null|
+token|bigint||not null|
+worker_id|text||not null|
+result|jsonb||not null|
+created_at|timestamp with time zone||not null|now()
+
+POST /consultations/1/tasks -> 202
+{"id": 1, "record_id": 1, "status": "queued", "seed": 304154436, "attempts": 0, "max_attempts": 3, "token": 0, "lease_until": null, "worker_id": null, "created_at": "2026-12-04T03:24:23.671537+00:00", "started_at": null, "finished_at": null}
+POST /consultations/999999/tasks -> 404 {"error":"not_found","message":"Консультативний висновок id=999999 не знайдено"}
+GET /tasks/1 -> 200
+{
+ "id": 1,
+ "record_id": 1,
+ "status": "done",
+ "seed": 304154436,
+ "attempts": 1,
+ "max_attempts": 3,
+ "token": 1,
+ "lease_until": "2026-12-04T03:24:28.683298+00:00",
+ "worker_id": "worker-5c498dc55-6bhwn",
+ "created_at": "2026-12-04T03:24:23.671537+00:00",
+ "started_at": "2026-12-04T03:24:23.683298+00:00",
+ "finished_at": "2026-12-04T03:24:23.709019+00:00",
+ "result": {
+  "token": 1,
+  "worker_id": "worker-5c498dc55-6bhwn",
+  "result": {
+   "std": 1181.9949,
+   "kept": 58991,
+   "mean": 2044.433,
+   "p_hi": 3889,
+   "p_lo": 200,
+   "removed": 6545
+  },
+  "created_at": "2026-12-04T03:24:23.709019+00:00"
+ },
+ "results_count": 1
+}
+GET /tasks/999999 -> 404
+GET /tasks?status=done&limit=5&offset=0 -> 200, total=1, items=1
+GET /tasks?status=bogus -> 400
+
+Результат обробки зрізу seed=304154436 локально: {"p_lo": 200, "p_hi": 3889, "removed": 6545, "kept": 58991, "mean": 2044.433, "std": 1181.9949}
+Збігається з результатом воркера: так
+
+> ряди в Prometheus
+tasks_queued: {'pod': 'web-7b467bf665-8d82d'} = 0
+tasks_running: {'pod': 'web-7b467bf665-8d82d'} = 0
+sum by (result) (worker_tasks_total): {'result': 'done'} = 1
+sum by (result) (worker_claims_total): {'result': 'empty'} = 1413, {'result': 'task'} = 1
+sum by (step) (worker_task_duration_seconds_count): {'step': 'claim'} = 1414, {'step': 'fetch'} = 1, {'step': 'process'} = 1, {'step': 'store'} = 1
+worker_tasks_in_flight: {'pod': 'worker-5c498dc55-6bhwn'} = 0
+цілі worker у Prometheus у стані UP: 1

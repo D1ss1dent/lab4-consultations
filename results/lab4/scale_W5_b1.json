@@ -1,0 +1,177 @@
+{
+ "W": 5,
+ "batch": 1,
+ "env": {
+  "CLAIM_MODE": "skip",
+  "RESULT_MODE": "upsert",
+  "LEASE_SECONDS": "5",
+  "HEARTBEAT": "1",
+  "POLL_MS": "10",
+  "FAIL_RATE": "0",
+  "BATCH": "1"
+ },
+ "queued_before": 400,
+ "counts": {
+  "done": 400
+ },
+ "X": 90.75,
+ "X_std": 40.52468383590426,
+ "window_seconds": 4,
+ "window": [
+  1796356311,
+  1796356315
+ ],
+ "per_second_window": [
+  113,
+  110,
+  110,
+  30
+ ],
+ "X_overall": 109.60672942812967,
+ "t_empty": 1796356314.225719,
+ "all_active": 1796356310.63423,
+ "t_first": 1796356310.611619,
+ "t_last": 1796356314.26103,
+ "drain_seconds": 3.6140999794006348,
+ "db_t0": 1796356308.19522,
+ "db_t1": 1796356322.830896,
+ "completions": {
+  "1796356310": 37,
+  "1796356311": 113,
+  "1796356312": 110,
+  "1796356313": 110,
+  "1796356314": 30
+ },
+ "worker_first_claim": [
+  {
+   "worker_id": "worker-5c498dc55-849v7",
+   "t": 1796356310.634163
+  },
+  {
+   "worker_id": "worker-5c498dc55-zwsss",
+   "t": 1796356310.633441
+  },
+  {
+   "worker_id": "worker-5c498dc55-c88d5",
+   "t": 1796356310.633374
+  },
+  {
+   "worker_id": "worker-5c498dc55-jl84t",
+   "t": 1796356310.63423
+  },
+  {
+   "worker_id": "worker-5c498dc55-z4gzg",
+   "t": 1796356310.611619
+  }
+ ],
+ "samples": [
+  {
+   "host": 1796356308.0957024,
+   "db": 1796356308.093612,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796356309.076035,
+   "db": 1796356309.074322,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796356310.0905354,
+   "db": 1796356310.088993,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796356311.1161478,
+   "db": 1796356311.113954,
+   "queued": 46,
+   "running": 3,
+   "done": 49,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 8,
+   "connections": 26
+  },
+  {
+   "host": 1796356312.1044726,
+   "db": 1796356312.102318,
+   "queued": 131,
+   "running": 5,
+   "done": 161,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 26
+  },
+  {
+   "host": 1796356313.105139,
+   "db": 1796356313.102827,
+   "queued": 125,
+   "running": 4,
+   "done": 271,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 3,
+   "connections": 26
+  },
+  {
+   "host": 1796356314.1103127,
+   "db": 1796356314.108927,
+   "queued": 15,
+   "running": 3,
+   "done": 382,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 4,
+   "connections": 26
+  }
+ ],
+ "prom": {
+  "window_s": 20,
+  "claim_p99_s": 0.009638919857301191,
+  "claim_p50_s": 0.0007520771852666482,
+  "claims_empty": 6989.706069293508,
+  "claims_task": 159.982,
+  "tasks_done": 164.7296,
+  "step_mean_s": {
+   "claim": 0.0012109591248436512,
+   "fetch": 0.001764910207747666,
+   "process": 0.025214259150205323,
+   "store": 0.009005098316950988
+  },
+  "db_tps": 465.69771318087874,
+  "db_cpu_cores": null,
+  "worker_cpu_cores": {
+   "worker-5c498dc55-z4gzg": 0.16356252529340348,
+   "worker-5c498dc55-zwsss": 0.16754348550483178
+  }
+ },
+ "prom_window": {
+  "db_tps": 462.70000000000005,
+  "db_cpu_cores": 0.18263754940711333
+ }
+}

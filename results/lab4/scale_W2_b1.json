@@ -1,0 +1,245 @@
+{
+ "W": 2,
+ "batch": 1,
+ "env": {
+  "CLAIM_MODE": "skip",
+  "RESULT_MODE": "upsert",
+  "LEASE_SECONDS": "5",
+  "HEARTBEAT": "1",
+  "POLL_MS": "10",
+  "FAIL_RATE": "0",
+  "BATCH": "1"
+ },
+ "queued_before": 400,
+ "counts": {
+  "done": 400
+ },
+ "X": 47.42857142857143,
+ "X_std": 0.9759000729485332,
+ "window_seconds": 7,
+ "window": [
+  1796356269,
+  1796356276
+ ],
+ "per_second_window": [
+  46,
+  48,
+  48,
+  48,
+  48,
+  48,
+  46
+ ],
+ "X_overall": 47.50637230443318,
+ "t_empty": 1796356276.979077,
+ "all_active": 1796356268.613148,
+ "t_first": 1796356268.6131,
+ "t_last": 1796356277.033023,
+ "drain_seconds": 8.365977048873901,
+ "db_t0": 1796356266.221546,
+ "db_t1": 1796356286.83249,
+ "completions": {
+  "1796356268": 18,
+  "1796356269": 46,
+  "1796356270": 48,
+  "1796356271": 48,
+  "1796356272": 48,
+  "1796356273": 48,
+  "1796356274": 48,
+  "1796356275": 46,
+  "1796356276": 49,
+  "1796356277": 1
+ },
+ "worker_first_claim": [
+  {
+   "worker_id": "worker-5c498dc55-zwpkd",
+   "t": 1796356268.613148
+  },
+  {
+   "worker_id": "worker-5c498dc55-424jn",
+   "t": 1796356268.6131
+  }
+ ],
+ "samples": [
+  {
+   "host": 1796356266.0927577,
+   "db": 1796356266.090864,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356267.0985222,
+   "db": 1796356267.098824,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356268.115173,
+   "db": 1796356268.114233,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356269.1232924,
+   "db": 1796356269.122012,
+   "queued": 78,
+   "running": 2,
+   "done": 22,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 20
+  },
+  {
+   "host": 1796356270.1291816,
+   "db": 1796356270.128258,
+   "queued": 231,
+   "running": 2,
+   "done": 70,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 20
+  },
+  {
+   "host": 1796356271.1397798,
+   "db": 1796356271.137924,
+   "queued": 280,
+   "running": 0,
+   "done": 120,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 21
+  },
+  {
+   "host": 1796356272.1530478,
+   "db": 1796356272.15182,
+   "queued": 232,
+   "running": 2,
+   "done": 166,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  },
+  {
+   "host": 1796356273.166286,
+   "db": 1796356273.164235,
+   "queued": 183,
+   "running": 2,
+   "done": 215,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  },
+  {
+   "host": 1796356274.174425,
+   "db": 1796356274.173949,
+   "queued": 134,
+   "running": 2,
+   "done": 264,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  },
+  {
+   "host": 1796356275.187059,
+   "db": 1796356275.186604,
+   "queued": 85,
+   "running": 2,
+   "done": 313,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  },
+  {
+   "host": 1796356276.2002213,
+   "db": 1796356276.198527,
+   "queued": 38,
+   "running": 2,
+   "done": 360,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  },
+  {
+   "host": 1796356277.213593,
+   "db": 1796356277.211667,
+   "queued": 0,
+   "running": 0,
+   "done": 400,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  },
+  {
+   "host": 1796356278.2157023,
+   "db": 1796356278.213849,
+   "queued": 0,
+   "running": 0,
+   "done": 400,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 21
+  }
+ ],
+ "prom": {
+  "window_s": 26,
+  "claim_p99_s": 0.0029925860577866403,
+  "claim_p50_s": 0.0006604364300143598,
+  "claims_empty": 2818.4703985199258,
+  "claims_task": 359.76045244524454,
+  "tasks_done": 361.45245244524455,
+  "step_mean_s": {
+   "claim": 0.0007832996543580942,
+   "fetch": 0.0018723011009857697,
+   "process": 0.03254363256882616,
+   "store": 0.005521813501612917
+  },
+  "db_tps": 193.76937693769375,
+  "db_cpu_cores": 0.08407321488434451,
+  "worker_cpu_cores": {
+   "worker-5c498dc55-zwpkd": 0.29888963058484413,
+   "worker-5c498dc55-424jn": 0.22036250533966653
+  }
+ },
+ "prom_window": {
+  "db_tps": 214.3,
+  "db_cpu_cores": null
+ }
+}

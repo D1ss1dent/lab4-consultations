@@ -1,0 +1,353 @@
+{
+ "W": 1,
+ "batch": 1,
+ "env": {
+  "CLAIM_MODE": "skip",
+  "RESULT_MODE": "upsert",
+  "LEASE_SECONDS": "5",
+  "HEARTBEAT": "1",
+  "POLL_MS": "10",
+  "FAIL_RATE": "0",
+  "BATCH": "1"
+ },
+ "queued_before": 400,
+ "counts": {
+  "done": 400
+ },
+ "X": 24.125,
+ "X_std": 0.6191391873668903,
+ "window_seconds": 16,
+ "window": [
+  1796356219,
+  1796356235
+ ],
+ "per_second_window": [
+  24,
+  24,
+  24,
+  25,
+  23,
+  25,
+  24,
+  24,
+  25,
+  25,
+  23,
+  24,
+  24,
+  24,
+  24,
+  24
+ ],
+ "X_overall": 24.119255264721268,
+ "t_empty": 1796356235.188661,
+ "all_active": 1796356218.62739,
+ "t_first": 1796356218.62739,
+ "t_last": 1796356235.21165,
+ "drain_seconds": 16.56127119064331,
+ "db_t0": 1796356216.211427,
+ "db_t1": 1796356244.843392,
+ "completions": {
+  "1796356218": 9,
+  "1796356219": 24,
+  "1796356220": 24,
+  "1796356221": 24,
+  "1796356222": 25,
+  "1796356223": 23,
+  "1796356224": 25,
+  "1796356225": 24,
+  "1796356226": 24,
+  "1796356227": 25,
+  "1796356228": 25,
+  "1796356229": 23,
+  "1796356230": 24,
+  "1796356231": 24,
+  "1796356232": 24,
+  "1796356233": 24,
+  "1796356234": 24,
+  "1796356235": 5
+ },
+ "worker_first_claim": [
+  {
+   "worker_id": "worker-5c498dc55-44s7g",
+   "t": 1796356218.62739
+  }
+ ],
+ "samples": [
+  {
+   "host": 1796356216.0815272,
+   "db": 1796356216.072957,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 18
+  },
+  {
+   "host": 1796356217.0843341,
+   "db": 1796356217.082101,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 18
+  },
+  {
+   "host": 1796356218.1047947,
+   "db": 1796356218.1028,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 18
+  },
+  {
+   "host": 1796356219.0916717,
+   "db": 1796356219.089813,
+   "queued": 84,
+   "running": 1,
+   "done": 11,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 3,
+   "connections": 18
+  },
+  {
+   "host": 1796356220.0959032,
+   "db": 1796356220.094469,
+   "queued": 262,
+   "running": 1,
+   "done": 35,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356221.1091228,
+   "db": 1796356221.106613,
+   "queued": 340,
+   "running": 0,
+   "done": 60,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 19
+  },
+  {
+   "host": 1796356222.1208158,
+   "db": 1796356222.119176,
+   "queued": 315,
+   "running": 1,
+   "done": 84,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356223.1343997,
+   "db": 1796356223.132016,
+   "queued": 290,
+   "running": 1,
+   "done": 109,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356224.1430278,
+   "db": 1796356224.141724,
+   "queued": 266,
+   "running": 1,
+   "done": 133,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356225.162953,
+   "db": 1796356225.157903,
+   "queued": 242,
+   "running": 1,
+   "done": 157,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356226.1727195,
+   "db": 1796356226.170961,
+   "queued": 217,
+   "running": 1,
+   "done": 182,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356227.1872575,
+   "db": 1796356227.185573,
+   "queued": 192,
+   "running": 1,
+   "done": 207,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356228.1949458,
+   "db": 1796356228.193506,
+   "queued": 168,
+   "running": 1,
+   "done": 231,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 19
+  },
+  {
+   "host": 1796356229.2072031,
+   "db": 1796356229.204635,
+   "queued": 143,
+   "running": 1,
+   "done": 256,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 19
+  },
+  {
+   "host": 1796356230.2182755,
+   "db": 1796356230.217002,
+   "queued": 118,
+   "running": 1,
+   "done": 281,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356231.229581,
+   "db": 1796356231.228573,
+   "queued": 94,
+   "running": 1,
+   "done": 305,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356232.2424777,
+   "db": 1796356232.241548,
+   "queued": 70,
+   "running": 1,
+   "done": 329,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356233.2534864,
+   "db": 1796356233.252253,
+   "queued": 46,
+   "running": 1,
+   "done": 353,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356234.261534,
+   "db": 1796356234.259963,
+   "queued": 23,
+   "running": 1,
+   "done": 376,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356235.2805717,
+   "db": 1796356235.279277,
+   "queued": 0,
+   "running": 0,
+   "done": 400,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  },
+  {
+   "host": 1796356236.2824414,
+   "db": 1796356236.281767,
+   "queued": 0,
+   "running": 0,
+   "done": 400,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 19
+  }
+ ],
+ "prom": {
+  "window_s": 34,
+  "claim_p99_s": 0.002479170792079208,
+  "claim_p50_s": 0.0005579787234042553,
+  "claims_empty": 1429.1333333333332,
+  "claims_task": 382.01545000000004,
+  "tasks_done": 383.25980000000004,
+  "step_mean_s": {
+   "claim": 0.0007869580662293906,
+   "fetch": 0.0016952626916144572,
+   "process": 0.03346669904219682,
+   "store": 0.004393113749992826
+  },
+  "db_tps": 101.90679378625242,
+  "db_cpu_cores": 0.04177665302606081,
+  "worker_cpu_cores": {
+   "worker-5c498dc55-44s7g": 0.2839664735830845
+  }
+ },
+ "prom_window": {
+  "db_tps": 104.93333333333334,
+  "db_cpu_cores": null
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "name": "lock_skip",
+ "env": {
+  "CLAIM_MODE": "skip",
+  "RESULT_MODE": "upsert",
+  "LEASE_SECONDS": "0",
+  "HEARTBEAT": "0",
+  "POLL_MS": "1",
+  "FAIL_RATE": "0",
+  "BATCH": "1"
+ },
+ "tasks": 300,
+ "counts": {
+  "done": 300
+ },
+ "results_rows": 300,
+ "dup_results": 0,
+ "D_results": 0.0,
+ "dup_logs": 0,
+ "D_logs": 0.0,
+ "multi_claim_logs": 0,
+ "dup_examples": [],
+ "duration_s": 5.724738597869873,
+ "lock_waits_max": 0,
+ "locks_not_granted_max": 0,
+ "samples": [
+  {
+   "host": 1796354784.2768893,
+   "db": 1796354784.274834,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354785.2616465,
+   "db": 1796354785.259826,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 3,
+   "connections": 22
+  },
+  {
+   "host": 1796354786.2742376,
+   "db": 1796354786.272744,
+   "queued": 0,
+   "running": 0,
+   "done": 0,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  },
+  {
+   "host": 1796354787.2783017,
+   "db": 1796354787.277227,
+   "queued": 0,
+   "running": 4,
+   "done": 31,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 2,
+   "connections": 22
+  },
+  {
+   "host": 1796354788.2944036,
+   "db": 1796354788.293021,
+   "queued": 0,
+   "running": 3,
+   "done": 134,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 3,
+   "connections": 22
+  },
+  {
+   "host": 1796354789.2862782,
+   "db": 1796354789.285155,
+   "queued": 1,
+   "running": 4,
+   "done": 232,
+   "failed": 0,
+   "lock_waits": 0,
+   "locks_not_granted": 0,
+   "active": 1,
+   "connections": 22
+  }
+ ],
+ "pods": [
+  "worker-54d9dcb677-bclmh",
+  "worker-54d9dcb677-dgq9m",
+  "worker-54d9dcb677-f8lbl",
+  "worker-54d9dcb677-kgkqv",
+  "worker-54d9dcb677-zks9j"
+ ],
+ "prom": {
+  "window_s": 19,
+  "claim_p99_s": 0.0009652674897119356,
+  "claim_p50_s": 0.0002592012346256372,
+  "claims_empty": 55763.1,
+  "claims_task": 165.93009999999998,
+  "tasks_done": 174.75220000000002,
+  "step_mean_s": {
+   "claim": 0.00033927475295437743,
+   "fetch": 0.0015532712846514829,
+   "process": 0.02653333981105946,
+   "store": 0.004291232538571927
+  },
+  "db_tps": 3092.072804853657,
+  "db_cpu_cores": null,
+  "worker_cpu_cores": {}
+ }
+}

@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-config
+  namespace: lab4
+data:
+  DB_HOST: db-0.db
+  DB_PORT: "5432"
+  DB_POOL_SIZE: "15"
+  TIMEOUT_GRACEFUL_SHUTDOWN: "8"
+  KEEP_ALIVE_TIMEOUT: "75"
